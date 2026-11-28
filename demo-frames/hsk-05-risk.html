@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1280px; height:720px; background:#0b1020; color:#e8ecf4;
+  font-family:'DejaVu Sans',sans-serif; overflow:hidden; }
+.slide { width:1280px; height:720px; padding:48px 64px; position:relative; }
+h1 { font-size:52px; line-height:1.15; }
+h2 { font-size:30px; color:#7fd4ff; margin-bottom:18px; }
+p, li { font-size:22px; line-height:1.5; }
+.small { font-size:17px; color:#9aa7bd; }
+.mono { font-family:'DejaVu Sans Mono',monospace; font-size:19px; word-break:break-all; }
+.tag { position:absolute; top:24px; right:32px; background:#1c2b4a; color:#7fd4ff;
+  border:1px solid #2e4a73; padding:6px 14px; border-radius:6px; font-size:16px; font-weight:bold; }
+.footer { position:absolute; bottom:22px; left:64px; right:64px; font-size:15px; color:#7d8aa5;
+  border-top:1px solid #22304d; padding-top:12px; }
+.accent { color:#7fd4ff; } .green { color:#4ade80; } .red { color:#f87171; }
+.card { background:#131c33; border:1px solid #22304d; border-radius:12px; padding:22px 26px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.grid4 { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:16px; }
+.card h3 { font-size:16px; color:#9aa7bd; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; }
+.card .big { font-size:34px; font-weight:bold; }
+.card .sub { font-size:16px; color:#9aa7bd; margin-top:6px; line-height:1.45; }
+table { border-collapse:collapse; width:100%; font-size:19px; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #22304d; }
+th { color:#9aa7bd; font-size:15px; text-transform:uppercase; letter-spacing:1px; }
+.term { background:#0a0f1e; border:1px solid #22304d; border-radius:10px; padding:20px 24px;
+  font-family:'DejaVu Sans Mono',monospace; font-size:18px; line-height:1.65; }
+.term .cmd { color:#7fd4ff; } .term .ok { color:#4ade80; } .term .dim { color:#7d8aa5; }
+ul { padding-left:26px; } li { margin-bottom:10px; }
+</style></head>
+<body><div class="slide"><div class="tag">OPAX GUARD · HSK TESTNET</div>
+<h2>Proof the risk control works — the contract says no</h2>
+<div class="term">
+<span class="dim">$ forge test --match-contract OpaxGuardVaultTest &nbsp; (Anvil fork, 28 Nov 2026)</span><br>
+<span class="cmd">trade(WHSK, 3 ether)</span> &nbsp; <span class="dim"># above the 2 WHSK per-trade cap</span><br>
+<span class="red">→ revert TradeTooLarge (0x04213078)</span><br>
+<span class="ok">vault balances unchanged — no funds moved</span><br><br>
+<span class="dim">also verified on the fork:</span><br>
+<span class="cmd">3rd trade of the day</span> → revert (daily cap) · <span class="cmd">non-agent caller</span> → revert NotAgent<br>
+<span class="cmd">token outside allowlist</span> → revert · <span class="cmd">drawdown &gt; 5%</span> → revert DrawdownBreached
+</div>
+<p style="margin-top:20px">Honest note: the revert was verified on an Anvil fork of the live testnet, not in a live transaction — the live vault carries the identical bytecode and the identical caps.</p>
+<div class="footer">OPAX Guard — HSK Chain testnet (chain 133) · test tokens only, bukan uang asli · Recorded live run 28 Nov 2026</div></div></body></html>

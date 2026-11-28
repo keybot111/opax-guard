@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1280px; height:720px; background:#0b1020; color:#e8ecf4;
+  font-family:'DejaVu Sans',sans-serif; overflow:hidden; }
+.slide { width:1280px; height:720px; padding:48px 64px; position:relative; }
+h1 { font-size:52px; line-height:1.15; }
+h2 { font-size:30px; color:#7fd4ff; margin-bottom:18px; }
+p, li { font-size:22px; line-height:1.5; }
+.small { font-size:17px; color:#9aa7bd; }
+.mono { font-family:'DejaVu Sans Mono',monospace; font-size:19px; word-break:break-all; }
+.tag { position:absolute; top:24px; right:32px; background:#1c2b4a; color:#7fd4ff;
+  border:1px solid #2e4a73; padding:6px 14px; border-radius:6px; font-size:16px; font-weight:bold; }
+.footer { position:absolute; bottom:22px; left:64px; right:64px; font-size:15px; color:#7d8aa5;
+  border-top:1px solid #22304d; padding-top:12px; }
+.accent { color:#7fd4ff; } .green { color:#4ade80; } .red { color:#f87171; }
+.card { background:#131c33; border:1px solid #22304d; border-radius:12px; padding:22px 26px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.grid4 { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:16px; }
+.card h3 { font-size:16px; color:#9aa7bd; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; }
+.card .big { font-size:34px; font-weight:bold; }
+.card .sub { font-size:16px; color:#9aa7bd; margin-top:6px; line-height:1.45; }
+table { border-collapse:collapse; width:100%; font-size:19px; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #22304d; }
+th { color:#9aa7bd; font-size:15px; text-transform:uppercase; letter-spacing:1px; }
+.term { background:#0a0f1e; border:1px solid #22304d; border-radius:10px; padding:20px 24px;
+  font-family:'DejaVu Sans Mono',monospace; font-size:18px; line-height:1.65; }
+.term .cmd { color:#7fd4ff; } .term .ok { color:#4ade80; } .term .dim { color:#7d8aa5; }
+ul { padding-left:26px; } li { margin-bottom:10px; }
+</style></head>
+<body><div class="slide"><div class="tag">OPAX GUARD · HSK TESTNET</div>
+<h2>Control the agent by chat — every change lands on-chain</h2>
+<div class="term">
+<span class="dim">Chat panel (dashboard) — documented commands:</span><br><br>
+<span class="cmd">Kamu: status</span><br>
+<span class="ok">OPAX: posisi 0.0099138 WHSK + 9,852 oUSDT · cap 2/5 WHSK · sinyal HOLD</span><br><br>
+<span class="cmd">Kamu: ubah ukuran trade jadi 1</span><br>
+<span class="dim">→ owner executes setCaps on-chain; the next trade follows the new cap</span><br><br>
+<span class="cmd">Kamu: jeda &nbsp;·&nbsp; lanjutkan</span><br>
+<span class="dim">→ pause / unpause the vault on-chain</span>
+</div>
+<p class="small" style="margin-top:16px">Example exchange, not a recorded live session: the commands are as documented in the dashboard, and the reply values match the recorded vault state. The chat session itself was not run live.</p>
+<p style="margin-top:10px">Parameter changes are owner-only transactions, still bounded by the vault. On-chain evidence from the deploy: setCaps txs <span class="mono">0x0adbafaa…</span>, <span class="mono">0xa95933bb…</span></p>
+<div class="footer">OPAX Guard — HSK Chain testnet (chain 133) · test tokens only, bukan uang asli · Recorded live run 28 Nov 2026</div></div></body></html>

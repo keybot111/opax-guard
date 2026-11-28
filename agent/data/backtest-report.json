@@ -1,0 +1,14 @@
+{
+  "days": 90,
+  "candles": 2160,
+  "trades": 70,
+  "buys": 32,
+  "sells": 38,
+  "wins": 3,
+  "finalEquity": 846.2665878362534,
+  "buyHoldEquity": 483.67753292595364,
+  "maxDrawdown": 0.19478655231061792,
+  "startPrice": 0.16407315303461606,
+  "finalPrice": 0.07935849787916555,
+  "generatedAt": "2026-11-27T21:19:50.656Z"
+}

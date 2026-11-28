@@ -1,0 +1,30 @@
+[
+  {
+    "time": "2026-11-27T21:16:24.388Z",
+    "action": "HOLD",
+    "reason": "No trade: deviation 0 bps is inside the ±80 bps band. (EMA filter skipped: not enough hourly history yet)",
+    "spot": 0.08,
+    "twap": 0.08,
+    "deviationBps": 0,
+    "status": "OBSERVED"
+  },
+  {
+    "time": "2026-11-27T21:16:29.527Z",
+    "action": "HOLD",
+    "reason": "No trade: deviation 0 bps is inside the ±80 bps band. (EMA filter skipped: not enough hourly history yet)",
+    "spot": 0.08,
+    "twap": 0.08,
+    "deviationBps": 0,
+    "status": "OBSERVED"
+  },
+  {
+    "time": "2026-11-27T21:16:38.000Z",
+    "action": "BUY",
+    "reason": "Spot 0.0409 is 4889 bps below TWAP 0.0800 — mean reversion up expected. (EMA filter skipped: not enough hourly history yet)",
+    "spot": 0.04088638744153191,
+    "twap": 0.08,
+    "deviationBps": -4889.2015698085115,
+    "status": "EXECUTED",
+    "txHash": "0x14cf77b507b7330ecc5b62a27985897e6e42f2f337877ae793889a0519393b73"
+  }
+]

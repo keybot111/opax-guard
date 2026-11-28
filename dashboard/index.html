@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OPAX Guard — AI Trading Agent di HSKSwap</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>OPAX Guard</h1>
+    <p class="sub">Agen trading AI dengan vault on-chain di HSKSwap &middot; identitas agen: <strong>opax11.ai</strong></p>
+    <p class="warn">HSK Chain testnet (chain 133) — semua token di sini adalah token test (tHSK, oUSDT mock), <strong>bukan uang asli</strong>.</p>
+  </div>
+  <div class="net">TESTNET</div>
+</header>
+
+<main>
+  <section class="cards" id="cards">
+    <div class="card"><h2>Harga WHSK</h2><div class="big" id="spot">—</div><div class="muted" id="twap">TWAP —</div></div>
+    <div class="card"><h2>Sinyal</h2><div class="big" id="signal">—</div><div class="muted" id="reason">—</div></div>
+    <div class="card"><h2>Vault</h2><div class="big" id="value">—</div><div class="muted" id="balances">—</div></div>
+    <div class="card"><h2>Cap</h2><div class="big" id="caps">—</div><div class="muted" id="spent">—</div></div>
+  </section>
+
+  <section class="panel">
+    <h2>Panel chat — kendalikan agen</h2>
+    <div id="chatlog" class="chatlog"></div>
+    <div class="chatrow">
+      <input id="chatinput" type="text" placeholder="Contoh: status &middot; ubah ukuran trade jadi 1 &middot; jeda" autocomplete="off">
+      <button id="chatsend">Kirim</button>
+    </div>
+    <p class="muted">Perintah: status &middot; ubah ukuran trade jadi X &middot; ubah cap harian jadi X &middot; jeda &middot; lanjutkan. Perubahan parameter dieksekusi on-chain oleh owner dan tetap dibatasi vault.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Parameter risiko (on-chain)</h2>
+    <div class="formrow">
+      <label>Ukuran trade (WHSK) <input id="inpTrade" type="number" step="0.1" min="0.1" value="2"></label>
+      <label>Cap harian (WHSK) <input id="inpDaily" type="number" step="0.5" min="0.5" value="5"></label>
+      <button id="btnParams">Simpan ke vault</button>
+      <span id="paramsMsg" class="muted"></span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Riwayat trade</h2>
+    <table id="trades"><thead><tr><th>Waktu</th><th>Aksi</th><th>Harga</th><th>Deviasi</th><th>Status</th><th>Tx</th></tr></thead><tbody></tbody></table>
+    <p class="muted">Trade testnet memakai token test. Backtest strategi memakai data mainnet nyata — lihat <a href="../docs/BACKTEST.md">BACKTEST.md</a>.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Tentang</h2>
+    <p>OPAX Guard mengunci dana di vault pintar: setiap trade harus lolos cap per trade, cap harian, stop-loss drawdown, allowlist router/pool, dan batas slippage — semuanya diperiksa <em>on-chain</em>, bukan janji off-chain. Sinyal: mean-reversion terhadap TWAP 5 jam, dikonfirmasi filter tren EMA-10/30. Kontrak: <code id="vaultAddr">—</code> · Pool: <code id="poolAddr">—</code></p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

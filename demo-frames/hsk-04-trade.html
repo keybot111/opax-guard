@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1280px; height:720px; background:#0b1020; color:#e8ecf4;
+  font-family:'DejaVu Sans',sans-serif; overflow:hidden; }
+.slide { width:1280px; height:720px; padding:48px 64px; position:relative; }
+h1 { font-size:52px; line-height:1.15; }
+h2 { font-size:30px; color:#7fd4ff; margin-bottom:18px; }
+p, li { font-size:22px; line-height:1.5; }
+.small { font-size:17px; color:#9aa7bd; }
+.mono { font-family:'DejaVu Sans Mono',monospace; font-size:19px; word-break:break-all; }
+.tag { position:absolute; top:24px; right:32px; background:#1c2b4a; color:#7fd4ff;
+  border:1px solid #2e4a73; padding:6px 14px; border-radius:6px; font-size:16px; font-weight:bold; }
+.footer { position:absolute; bottom:22px; left:64px; right:64px; font-size:15px; color:#7d8aa5;
+  border-top:1px solid #22304d; padding-top:12px; }
+.accent { color:#7fd4ff; } .green { color:#4ade80; } .red { color:#f87171; }
+.card { background:#131c33; border:1px solid #22304d; border-radius:12px; padding:22px 26px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.grid4 { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:16px; }
+.card h3 { font-size:16px; color:#9aa7bd; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; }
+.card .big { font-size:34px; font-weight:bold; }
+.card .sub { font-size:16px; color:#9aa7bd; margin-top:6px; line-height:1.45; }
+table { border-collapse:collapse; width:100%; font-size:19px; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #22304d; }
+th { color:#9aa7bd; font-size:15px; text-transform:uppercase; letter-spacing:1px; }
+.term { background:#0a0f1e; border:1px solid #22304d; border-radius:10px; padding:20px 24px;
+  font-family:'DejaVu Sans Mono',monospace; font-size:18px; line-height:1.65; }
+.term .cmd { color:#7fd4ff; } .term .ok { color:#4ade80; } .term .dim { color:#7d8aa5; }
+ul { padding-left:26px; } li { margin-bottom:10px; }
+</style></head>
+<body><div class="slide"><div class="tag">OPAX GUARD · HSK TESTNET</div>
+<h2>The first real trade — detected, checked, executed</h2>
+<svg width="700" height="300" viewBox="0 0 700 300" style="background:#131c33; border:1px solid #22304d; border-radius:12px; float:left">
+  <text x="20" y="28" fill="#9aa7bd" font-size="15">WHSK price (oUSDT) — live testnet pool</text>
+  <line x1="60" y1="60" x2="60" y2="250" stroke="#22304d"/><line x1="60" y1="250" x2="680" y2="250" stroke="#22304d"/>
+  <text x="14" y="70" fill="#9aa7bd" font-size="13">0.080</text><text x="14" y="165" fill="#9aa7bd" font-size="13">0.077</text><text x="14" y="250" fill="#9aa7bd" font-size="13">0.074</text>
+  <line x1="60" y1="70" x2="680" y2="70" stroke="#2e4a73" stroke-dasharray="5 5"/>
+  <text x="560" y="60" fill="#7fd4ff" font-size="13">TWAP 0.0800</text>
+  <polyline points="90,70 280,70 470,240 650,95" fill="none" stroke="#4ade80" stroke-width="3"/>
+  <circle cx="90" cy="70" r="5" fill="#7fd4ff"/><circle cx="280" cy="70" r="5" fill="#7fd4ff"/>
+  <circle cx="470" cy="240" r="6" fill="#f87171"/><circle cx="650" cy="95" r="6" fill="#4ade80"/>
+  <text x="80" y="290" fill="#9aa7bd" font-size="13">05:21:36</text><text x="260" y="290" fill="#9aa7bd" font-size="13">05:21:39</text>
+  <text x="430" y="290" fill="#f87171" font-size="13">owner sells → 0.0740</text><text x="600" y="290" fill="#4ade80" font-size="13">~0.0797</text>
+</svg>
+<div style="margin-left:730px">
+<ul>
+<li>Owner sells 0.002 WHSK via router → price drops to <b>0.0740</b> (−752 bps vs TWAP)</li>
+<li>Agent detects the deviation → <span class="green"><b>BUY</b></span> through the vault</li>
+<li>Spent <b>148 unit oUSDT</b> → received <b>0.0019138 WHSK</b></li>
+<li>Price recovers to ~0.0797 — mean reversion, visible on-chain</li>
+</ul>
+<p class="mono" style="margin-top:16px; font-size:15px">tx 0x0e48fbebebc97e83b3c94be28<br>355a14c6b9daddd992246f9d83b84f9e4990f0<br><span style="color:#9aa7bd">block 36315741 · gas 445,737 · status success</span></p>
+</div>
+<div class="footer">OPAX Guard — HSK Chain testnet (chain 133) · test tokens only, bukan uang asli · Recorded live run 28 Nov 2026</div></div></body></html>

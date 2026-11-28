@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { width:1280px; height:720px; background:#0b1020; color:#e8ecf4;
+  font-family:'DejaVu Sans',sans-serif; overflow:hidden; }
+.slide { width:1280px; height:720px; padding:48px 64px; position:relative; }
+h1 { font-size:52px; line-height:1.15; }
+h2 { font-size:30px; color:#7fd4ff; margin-bottom:18px; }
+p, li { font-size:22px; line-height:1.5; }
+.small { font-size:17px; color:#9aa7bd; }
+.mono { font-family:'DejaVu Sans Mono',monospace; font-size:19px; word-break:break-all; }
+.tag { position:absolute; top:24px; right:32px; background:#1c2b4a; color:#7fd4ff;
+  border:1px solid #2e4a73; padding:6px 14px; border-radius:6px; font-size:16px; font-weight:bold; }
+.footer { position:absolute; bottom:22px; left:64px; right:64px; font-size:15px; color:#7d8aa5;
+  border-top:1px solid #22304d; padding-top:12px; }
+.accent { color:#7fd4ff; } .green { color:#4ade80; } .red { color:#f87171; }
+.card { background:#131c33; border:1px solid #22304d; border-radius:12px; padding:22px 26px; }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.grid4 { display:grid; grid-template-columns:1fr 1fr 1fr 1fr; gap:16px; }
+.card h3 { font-size:16px; color:#9aa7bd; text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; }
+.card .big { font-size:34px; font-weight:bold; }
+.card .sub { font-size:16px; color:#9aa7bd; margin-top:6px; line-height:1.45; }
+table { border-collapse:collapse; width:100%; font-size:19px; }
+th, td { text-align:left; padding:10px 12px; border-bottom:1px solid #22304d; }
+th { color:#9aa7bd; font-size:15px; text-transform:uppercase; letter-spacing:1px; }
+.term { background:#0a0f1e; border:1px solid #22304d; border-radius:10px; padding:20px 24px;
+  font-family:'DejaVu Sans Mono',monospace; font-size:18px; line-height:1.65; }
+.term .cmd { color:#7fd4ff; } .term .ok { color:#4ade80; } .term .dim { color:#7d8aa5; }
+ul { padding-left:26px; } li { margin-bottom:10px; }
+</style></head>
+<body><div class="slide"><div class="tag">OPAX GUARD · HSK TESTNET</div>
+<h2>Dashboard — live run snapshot</h2>
+<div class="grid4">
+  <div class="card"><h3>Harga WHSK</h3><div class="big">0.0740</div><div class="sub">oUSDT · TWAP 0.0800 · dev <span class="red">−752 bps</span></div></div>
+  <div class="card"><h3>Sinyal</h3><div class="big" style="color:#4ade80">BUY</div><div class="sub">Spot 752 bps below TWAP — mean reversion up expected</div></div>
+  <div class="card"><h3>Vault</h3><div class="big" style="font-size:26px">0.0099138 WHSK</div><div class="sub">+ 9,852 unit oUSDT · after the first trade</div></div>
+  <div class="card"><h3>Cap</h3><div class="big">2 / 5 WHSK</div><div class="sub">per trade / per day · spent today: 148 unit oUSDT</div></div>
+</div>
+<h2 style="margin-top:26px">Riwayat trade — recorded</h2>
+<table>
+<tr><th>Waktu (WIB)</th><th>Aksi</th><th>Harga</th><th>Deviasi</th><th>Status</th><th>Tx</th></tr>
+<tr><td>05:21:36</td><td>HOLD</td><td>0.0800</td><td>0 bps</td><td>OBSERVED</td><td>—</td></tr>
+<tr><td>05:21:39</td><td>HOLD</td><td>0.0800</td><td>0 bps</td><td>OBSERVED</td><td>—</td></tr>
+<tr><td>05:22:10</td><td style="color:#4ade80"><b>BUY</b></td><td>0.0740</td><td>−752 bps</td><td>EXECUTED</td><td class="mono">0x0e48fbeb…4990f0</td></tr>
+</table>
+<p class="small" style="margin-top:14px">Vault 0xCC9a739459283CC0D621068BeBf5AAf3dAfB1568 · Pool 0x5A75902c085FB16220823a29FbE15442d49a8e4D</p>
+<div class="footer">OPAX Guard — HSK Chain testnet (chain 133) · test tokens only, bukan uang asli · Recorded live run 28 Nov 2026</div></div></body></html>
