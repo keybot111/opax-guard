@@ -1,14 +1,8 @@
 # Draf Submisi DoraHacks — OPAX Guard (HSK Chain Horizon)
 
-**Status draf — BELUM di-submit. Repo GitHub sedang dibuat via browser; isi link repo begitu jadi.**
+**Status draf — BELUM di-submit. Repo SUDAH ADA dan terisi (29 Nov 2026 ~02:08 WIB).**
 
-## Data submisi
-
-- **Hackathon:** HSK Chain Horizon Hackathon Seoul
-- **Track:** AI Agent Trading (Track 1)
-- **Nama proyek:** OPAX Guard
-- **Deadline:** 3 Des 2026 11:00 WIB. Demo Day offline Seoul 5 Des; proyek tanpa slot demo tetap bisa menang.
-- **Repo:** (isi setelah repo `opax-guard` jadi dan diisi)
+- **Repo:** https://github.com/keybot111/opax-guard — commit `5be4fb85` (59 file: vault, agent, dashboard, docs; video mp4 + frame PNG tidak ikut push karena GitHub push hanya teks — video submisi tetap via YouTube/Loom)
 - **Demo video:** maks 3 menit, WAJIB di-host di YouTube atau Loom (mp4 di repo ini hanya sumber; bukan link submisi)
 - **Live:** vault testnet `0xCC9a739459283CC0D621068BeBf5AAf3dAfB1568` (chain 133); pool WHSK/oUSDT `0x5A75902c085FB16220823a29FbE15442d49a8e4D`
 
@@ -28,10 +22,10 @@ Jujur soal hasil: backtest 90 hari menunjukkan strategi ini membatasi kerugian (
 
 ## Checklist sebelum submit
 
-- [ ] Repo `opax-guard` dibuat, kode di-push
+- [ ] Repo `opax-guard` dibuat, kode di-push — SELESAI 29 Nov 02:08 WIB (commit `5be4fb85`)
 - [ ] Demo video diunggah ke YouTube/Loom (link video)
 - [ ] README + docs/ARCHITECTURE.md + docs/BACKTEST.md + VERIFICATION.md di repo
-- [ ] Pitch Deck (PDF) dibuat — BELUM ADA, harus dibuat sebelum submit
+- [ ] Pitch Deck (PDF) dibuat — SELESAI 29 Nov 02:11 WIB (`docs/OPAX-Guard-Pitch-Deck.pdf`, 9 slide, 151.723 byte; sumber HTML `docs/pitch-deck.html` bisa diedit; belum di-push ke GitHub karena push hanya teks — PDF dilampirkan/diunggah saat submit)
 - [ ] Live demo URL: dashboard statis di-host (GitHub Pages dari repo)
 - [ ] KEPUTUSAN USER: deploy mainnet (HSK asli, ~<$5) atau submit testnet-only dengan risiko tidak eligible hadiah
 - [ ] User review draf ini
